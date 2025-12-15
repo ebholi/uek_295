@@ -44,7 +44,7 @@ app.get('/public', (request, response) => {
   console.log(`${currentTime}: /public visited`)
 })
 
-app.get('/private', (request, response) => {
+app.get('/private', auth, (request, response) => {
   const currentTime = getTime()
 
   response.sendFile(path.join(__dirname, 'private', 'private.html'))

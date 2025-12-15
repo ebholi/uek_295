@@ -75,7 +75,7 @@ app.post('/name', (request, response) => {
   const { name } = request.body
 
   if (!name) {
-    return res.status(400).send('Please provide a name in the request body.')
+    return response.status(400).send('Please provide a name in the request body.')
   }
 
   names.push(name)
